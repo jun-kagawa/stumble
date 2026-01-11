@@ -8,5 +8,7 @@ Rails.application.routes.draw do
   # root "posts#index"
   get "/words/:id", to: "word#index"
   post "/words", to: "word#create"
+  patch "/words/:id", to: "word#update"
   delete "words/:id", to: "word#delete"
 end
+

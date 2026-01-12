@@ -6,9 +6,5 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
-  get "/words/:id", to: "word#index"
-  post "/words", to: "word#create"
-  patch "/words/:id", to: "word#update"
-  delete "words/:id", to: "word#delete"
+  resources :words, only: [:show, :create, :update, :destroy]
 end
-

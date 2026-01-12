@@ -8,5 +8,6 @@
 #  updated_at :datetime         not null
 #
 class Word < ApplicationRecord
+  validates :value, presence: true
 end
 
